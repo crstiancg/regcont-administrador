@@ -47,7 +47,7 @@ return new class extends Migration
             $table->unsignedInteger('votos_validos_1v')->nullable();
             $table->timestamps();
 
-            $table->unique(['proceso_electoral_id', 'distrito_id']);
+            $table->unique(['proceso_electoral_id', 'distrito_id'], 'ref_dist_proceso_dist_uq');
         });
 
         Schema::create('referencia_votos', function (Blueprint $table) {
@@ -57,7 +57,7 @@ return new class extends Migration
             $table->unsignedInteger('votos')->default(0);
             $table->timestamps();
 
-            $table->unique(['referencia_distrito_id', 'candidato_id']);
+            $table->unique(['referencia_distrito_id', 'candidato_id'], 'ref_votos_ref_cand_uq');
         });
     }
 

@@ -36,7 +36,7 @@ return new class extends Migration
             $table->foreignId('persona_id')->constrained('personas')->restrictOnDelete();
             $table->timestamps();
 
-            $table->unique(['proceso_electoral_id', 'local_votacion_id']);
+            $table->unique(['proceso_electoral_id', 'local_votacion_id'], 'coord_local_proceso_local_uq');
         });
 
         Schema::create('personeros_mesa', function (Blueprint $table) {

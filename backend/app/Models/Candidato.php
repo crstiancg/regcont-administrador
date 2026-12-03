@@ -8,7 +8,7 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 #[Table('candidatos')]
-#[Fillable(['proceso_electoral_id', 'organizacion_politica_id', 'codigo', 'nombre', 'color', 'orden'])]
+#[Fillable(['proceso_electoral_id', 'organizacion_politica_id', 'codigo', 'nombre', 'color', 'foto', 'orden'])]
 class Candidato extends Model
 {
     public function proceso(): BelongsTo
