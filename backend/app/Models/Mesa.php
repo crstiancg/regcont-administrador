@@ -33,6 +33,15 @@ class Mesa extends Model
         return $this->hasOne(PersoneroMesa::class)->where('tipo', 'titular');
     }
 
+    /**
+     * Coordinador del local de la mesa. Al hacer eager loading, restringir por
+     * proceso: with(['coordinador' => fn ($q) => $q->where('proceso_electoral_id', $id)]).
+     */
+    public function coordinador(): HasOne
+    {
+        return $this->hasOne(CoordinadorLocal::class, 'local_votacion_id', 'local_votacion_id');
+    }
+
     public function acta(): HasOne
     {
         return $this->hasOne(Acta::class);

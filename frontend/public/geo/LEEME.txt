@@ -1,0 +1,11 @@
+puno-provincia.json — límites de los 15 distritos de la provincia de Puno.
+
+Derivado de peru_distrital_simple.geojson del proyecto
+https://github.com/juaneladio/peru-geojson (fuente original: INEI 2007,
+vía Geoservidor MINAM / GEOIDEP), distribuido bajo Mozilla Public License 2.0
+(https://mozilla.org/MPL/2.0/). Este archivo se mantiene bajo la misma licencia.
+
+Cambios: solo la provincia de Puno; ubigeos INEI (21xxxx) reemplazados por
+los de RENIEC/ONPE (20xxxx); coordenadas redondeadas a 4 decimales.
+El distrito de AMANTANI no tiene geometría en el archivo fuente: su polígono
+(islas Amantaní y Taquile) es un trazo APROXIMADO solo para visualización.

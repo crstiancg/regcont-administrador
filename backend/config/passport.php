@@ -45,4 +45,20 @@ return [
 
     'connection' => env('PASSPORT_CONNECTION'),
 
+    /*
+    |--------------------------------------------------------------------------
+    | Password Grant Client
+    |--------------------------------------------------------------------------
+    |
+    | Cliente que usan el frontend y la PWA para pedir tokens a /oauth/token.
+    | ID y secret fijos (los siembra ClientTokenSeeder) para que el front los
+    | tenga en su .env. El secret se guarda hasheado en la base.
+    |
+    */
+
+    'password_client' => [
+        'id' => env('PASSPORT_PASSWORD_CLIENT_ID'),
+        'secret' => env('PASSPORT_PASSWORD_CLIENT_SECRET'),
+    ],
+
 ];

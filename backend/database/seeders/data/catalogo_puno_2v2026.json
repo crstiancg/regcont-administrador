@@ -1,0 +1,604 @@
+{
+ "config": {
+  "proceso": {
+   "nombre": "Segunda Elección Regional 2026",
+   "cargo": "Gobernador y Vicegobernador Regional de Puno",
+   "ambito": "Provincia de Puno",
+   "fecha": "06/12/2026",
+   "oficina": "Oficina General de Personeros – Provincia de Puno"
+  },
+  "candidatos": [
+   {
+    "codigo": "C1",
+    "nombre": "EDUARDO QUISPE PANDIA",
+    "organizacion": "AHORA NACIÓN - AN"
+   },
+   {
+    "codigo": "C2",
+    "nombre": "JHOMAR MARCELINO TONCONI QUISPE",
+    "organizacion": "ASI - JUNTOS POR EL PERÚ"
+   }
+  ],
+  "estados": [
+   {
+    "nombre": "Normal",
+    "computa": true,
+    "descripcion": "Se computa"
+   },
+   {
+    "nombre": "Con votos impugnados",
+    "computa": true,
+    "descripcion": "Se computa"
+   },
+   {
+    "nombre": "Observada",
+    "computa": false,
+    "descripcion": "No se computa (va al JEE)"
+   },
+   {
+    "nombre": "Anulada",
+    "computa": false,
+    "descripcion": "No se computa"
+   }
+  ]
+ },
+ "distritos": [
+  {
+   "ubigeo": "200101",
+   "nombre": "PUNO",
+   "mesas_onpe": 348,
+   "electores_onpe": 103631,
+   "validos_1v": 73711,
+   "votos_1v_c1": 8543,
+   "votos_1v_c2": 14800
+  },
+  {
+   "ubigeo": "200102",
+   "nombre": "ACORA",
+   "mesas_onpe": 65,
+   "electores_onpe": 18618,
+   "validos_1v": 12190,
+   "votos_1v_c1": 1471,
+   "votos_1v_c2": 2071
+  },
+  {
+   "ubigeo": "200103",
+   "nombre": "ATUNCOLLA",
+   "mesas_onpe": 15,
+   "electores_onpe": 4458,
+   "validos_1v": 3630,
+   "votos_1v_c1": 854,
+   "votos_1v_c2": 1287
+  },
+  {
+   "ubigeo": "200104",
+   "nombre": "CAPACHICA",
+   "mesas_onpe": 31,
+   "electores_onpe": 8852,
+   "validos_1v": 6354,
+   "votos_1v_c1": 1011,
+   "votos_1v_c2": 1658
+  },
+  {
+   "ubigeo": "200105",
+   "nombre": "COATA",
+   "mesas_onpe": 26,
+   "electores_onpe": 6617,
+   "validos_1v": 5304,
+   "votos_1v_c1": 868,
+   "votos_1v_c2": 2115
+  },
+  {
+   "ubigeo": "200106",
+   "nombre": "CHUCUITO",
+   "mesas_onpe": 26,
+   "electores_onpe": 6626,
+   "validos_1v": 4820,
+   "votos_1v_c1": 372,
+   "votos_1v_c2": 1288
+  },
+  {
+   "ubigeo": "200107",
+   "nombre": "HUATA",
+   "mesas_onpe": 11,
+   "electores_onpe": 3181,
+   "validos_1v": 2330,
+   "votos_1v_c1": 614,
+   "votos_1v_c2": 690
+  },
+  {
+   "ubigeo": "200108",
+   "nombre": "MAÑAZO",
+   "mesas_onpe": 16,
+   "electores_onpe": 4640,
+   "validos_1v": 3451,
+   "votos_1v_c1": 1022,
+   "votos_1v_c2": 901
+  },
+  {
+   "ubigeo": "200109",
+   "nombre": "PAUCARCOLLA",
+   "mesas_onpe": 18,
+   "electores_onpe": 4643,
+   "validos_1v": 3730,
+   "votos_1v_c1": 392,
+   "votos_1v_c2": 1297
+  },
+  {
+   "ubigeo": "200110",
+   "nombre": "PICHACANI",
+   "mesas_onpe": 20,
+   "electores_onpe": 5155,
+   "validos_1v": 3691,
+   "votos_1v_c1": 148,
+   "votos_1v_c2": 1004
+  },
+  {
+   "ubigeo": "200111",
+   "nombre": "SAN ANTONIO",
+   "mesas_onpe": 4,
+   "electores_onpe": 1132,
+   "validos_1v": 856,
+   "votos_1v_c1": 66,
+   "votos_1v_c2": 320
+  },
+  {
+   "ubigeo": "200112",
+   "nombre": "TIQUILLACA",
+   "mesas_onpe": 9,
+   "electores_onpe": 2645,
+   "validos_1v": 1899,
+   "votos_1v_c1": 104,
+   "votos_1v_c2": 646
+  },
+  {
+   "ubigeo": "200113",
+   "nombre": "VILQUE",
+   "mesas_onpe": 10,
+   "electores_onpe": 2793,
+   "validos_1v": 2294,
+   "votos_1v_c1": 649,
+   "votos_1v_c2": 711
+  },
+  {
+   "ubigeo": "200114",
+   "nombre": "PLATERIA",
+   "mesas_onpe": 24,
+   "electores_onpe": 6426,
+   "validos_1v": 4729,
+   "votos_1v_c1": 307,
+   "votos_1v_c2": 1105
+  },
+  {
+   "ubigeo": "200115",
+   "nombre": "AMANTANI",
+   "mesas_onpe": 16,
+   "electores_onpe": 4164,
+   "validos_1v": 1843,
+   "votos_1v_c1": 103,
+   "votos_1v_c2": 320
+  }
+ ],
+ "locales": [
+  {
+   "distrito": "PUNO",
+   "codigo_onpe": "4342",
+   "nombre": "IE 70003 SAGRADO CORAZON DE JESUS"
+  },
+  {
+   "distrito": "PUNO",
+   "codigo_onpe": "4344",
+   "nombre": "IE 70005 CORAZON DE JESUS"
+  },
+  {
+   "distrito": "PUNO",
+   "codigo_onpe": "15958",
+   "nombre": "IE 70010 GRAN UNIDAD ESCOLAR SAN CARLOS"
+  },
+  {
+   "distrito": "PUNO",
+   "codigo_onpe": "53732",
+   "nombre": "IE 70025 INDEPENDENCIA"
+  },
+  {
+   "distrito": "PUNO",
+   "codigo_onpe": "53576",
+   "nombre": "IE 70092 THUNUHUIRI"
+  },
+  {
+   "distrito": "PUNO",
+   "codigo_onpe": "5192",
+   "nombre": "IE 71001 ALMIRANTE MIGUEL GRAU"
+  },
+  {
+   "distrito": "PUNO",
+   "codigo_onpe": "5185",
+   "nombre": "IE 71013 GLORIOSO SAN CARLOS"
+  },
+  {
+   "distrito": "PUNO",
+   "codigo_onpe": "15985",
+   "nombre": "IE ADVENTISTA PUNO"
+  },
+  {
+   "distrito": "PUNO",
+   "codigo_onpe": "4349",
+   "nombre": "IE COMERCIAL 45 EMILIO ROMERO PADILLA"
+  },
+  {
+   "distrito": "PUNO",
+   "codigo_onpe": "17890",
+   "nombre": "IE EMBLEMATICA 70029 MARIA AUXILIADORA"
+  },
+  {
+   "distrito": "PUNO",
+   "codigo_onpe": "7652",
+   "nombre": "IE EMBLEMATICA MARIA AUXILIADORA"
+  },
+  {
+   "distrito": "PUNO",
+   "codigo_onpe": "4340",
+   "nombre": "IE GLORIOSO SAN CARLOS"
+  },
+  {
+   "distrito": "PUNO",
+   "codigo_onpe": "4350",
+   "nombre": "IE GRAN UNIDAD ESCOLAR SAN CARLOS"
+  },
+  {
+   "distrito": "PUNO",
+   "codigo_onpe": "5184",
+   "nombre": "IE INDUSTRIAL 32"
+  },
+  {
+   "distrito": "PUNO",
+   "codigo_onpe": "4351",
+   "nombre": "IE JOSE ANTONIO ENCINAS"
+  },
+  {
+   "distrito": "PUNO",
+   "codigo_onpe": "40775",
+   "nombre": "IE PARROQUIAL INMACULADA"
+  },
+  {
+   "distrito": "PUNO",
+   "codigo_onpe": "40776",
+   "nombre": "IE PRIVADA COLVER"
+  },
+  {
+   "distrito": "PUNO",
+   "codigo_onpe": "15975",
+   "nombre": "IE PRIVADA CRAMER"
+  },
+  {
+   "distrito": "PUNO",
+   "codigo_onpe": "15978",
+   "nombre": "IE PRIVADA JAMES BALDWIN"
+  },
+  {
+   "distrito": "PUNO",
+   "codigo_onpe": "4353",
+   "nombre": "IE SANTA ROSA"
+  },
+  {
+   "distrito": "PUNO",
+   "codigo_onpe": "4345",
+   "nombre": "IEP 70024 LAYKAKOTA"
+  },
+  {
+   "distrito": "PUNO",
+   "codigo_onpe": "15980",
+   "nombre": "IEP SAN IGNACIO DE LOYOLA"
+  },
+  {
+   "distrito": "PUNO",
+   "codigo_onpe": "15994",
+   "nombre": "IESP PUBLICO PUNO"
+  },
+  {
+   "distrito": "ACORA",
+   "codigo_onpe": "4355",
+   "nombre": "IE 70075 ACORA"
+  },
+  {
+   "distrito": "ACORA",
+   "codigo_onpe": "4356",
+   "nombre": "IE 70078"
+  },
+  {
+   "distrito": "ACORA",
+   "codigo_onpe": "40784",
+   "nombre": "IE 70116 CARITAMAYA"
+  },
+  {
+   "distrito": "ACORA",
+   "codigo_onpe": "40785",
+   "nombre": "IE 70168 CARUMAS"
+  },
+  {
+   "distrito": "ACORA",
+   "codigo_onpe": "15897",
+   "nombre": "IE ALFONSO TORRES LUNA"
+  },
+  {
+   "distrito": "ACORA",
+   "codigo_onpe": "6371",
+   "nombre": "IE AYMARA"
+  },
+  {
+   "distrito": "ACORA",
+   "codigo_onpe": "53519",
+   "nombre": "IE FRANCISCO BOLOGNESI CERVANTES"
+  },
+  {
+   "distrito": "ACORA",
+   "codigo_onpe": "40786",
+   "nombre": "IE PRIVADA NUR"
+  },
+  {
+   "distrito": "ACORA",
+   "codigo_onpe": "40939",
+   "nombre": "IE RICARDO PALMA TOTORANI"
+  },
+  {
+   "distrito": "ACORA",
+   "codigo_onpe": "40781",
+   "nombre": "IEI 194 CORAZON DE JESUS"
+  },
+  {
+   "distrito": "ACORA",
+   "codigo_onpe": "55145",
+   "nombre": "IEP 70616 DE HUANTACACHI - CHILA"
+  },
+  {
+   "distrito": "ACORA",
+   "codigo_onpe": "55130",
+   "nombre": "IES CARLOS DANTE NAVA - CCPP JAYU JAYU"
+  },
+  {
+   "distrito": "ACORA",
+   "codigo_onpe": "55136",
+   "nombre": "IES ENRIQUE ENCINAS FRANCO"
+  },
+  {
+   "distrito": "ATUNCOLLA",
+   "codigo_onpe": "15903",
+   "nombre": "IE 70009 VIRGEN DEL CARMEN"
+  },
+  {
+   "distrito": "ATUNCOLLA",
+   "codigo_onpe": "7595",
+   "nombre": "IE 70713 SAN JOSE PRINCIPIO"
+  },
+  {
+   "distrito": "ATUNCOLLA",
+   "codigo_onpe": "6377",
+   "nombre": "IE SAN ANDRES"
+  },
+  {
+   "distrito": "CAPACHICA",
+   "codigo_onpe": "53944",
+   "nombre": "IE 70020 YAPURA"
+  },
+  {
+   "distrito": "CAPACHICA",
+   "codigo_onpe": "40789",
+   "nombre": "IE 70028 CHAPA"
+  },
+  {
+   "distrito": "CAPACHICA",
+   "codigo_onpe": "4360",
+   "nombre": "IE 70036"
+  },
+  {
+   "distrito": "CAPACHICA",
+   "codigo_onpe": "40791",
+   "nombre": "IE ENRIQUE TORRES BELON"
+  },
+  {
+   "distrito": "CAPACHICA",
+   "codigo_onpe": "4361",
+   "nombre": "IE JOSE CARLOS MARIATEGUI"
+  },
+  {
+   "distrito": "COATA",
+   "codigo_onpe": "15919",
+   "nombre": "IE 70030"
+  },
+  {
+   "distrito": "COATA",
+   "codigo_onpe": "7327",
+   "nombre": "IE 70034 NUESTRA SEÑORA DE LA MERCED"
+  },
+  {
+   "distrito": "COATA",
+   "codigo_onpe": "53403",
+   "nombre": "IE 70667"
+  },
+  {
+   "distrito": "COATA",
+   "codigo_onpe": "4362",
+   "nombre": "IE SAN AGUSTIN"
+  },
+  {
+   "distrito": "COATA",
+   "codigo_onpe": "55147",
+   "nombre": "IEI 1292 - CCPP CARATA"
+  },
+  {
+   "distrito": "COATA",
+   "codigo_onpe": "7596",
+   "nombre": "IESTI TAHUANTINSUYO SUCASCO"
+  },
+  {
+   "distrito": "CHUCUITO",
+   "codigo_onpe": "4363",
+   "nombre": "IE 70076"
+  },
+  {
+   "distrito": "CHUCUITO",
+   "codigo_onpe": "7189",
+   "nombre": "IE 70096 - COCHIRAYA"
+  },
+  {
+   "distrito": "CHUCUITO",
+   "codigo_onpe": "7190",
+   "nombre": "IE 70123 - PARINA"
+  },
+  {
+   "distrito": "CHUCUITO",
+   "codigo_onpe": "54763",
+   "nombre": "IE 70694"
+  },
+  {
+   "distrito": "CHUCUITO",
+   "codigo_onpe": "52809",
+   "nombre": "IE AGROPECUARIO INDUSTRIAL POTOJANI GRANDE"
+  },
+  {
+   "distrito": "CHUCUITO",
+   "codigo_onpe": "4364",
+   "nombre": "IE EMILIO ROMERO PADILLA"
+  },
+  {
+   "distrito": "CHUCUITO",
+   "codigo_onpe": "4365",
+   "nombre": "IE INCA GARCILASO DE LA VEGA"
+  },
+  {
+   "distrito": "CHUCUITO",
+   "codigo_onpe": "55146",
+   "nombre": "IE MARIANO MELGAR VALDIVIESO - CCPP TACASAYA"
+  },
+  {
+   "distrito": "HUATA",
+   "codigo_onpe": "4366",
+   "nombre": "IE SAN JUAN DE HUATA"
+  },
+  {
+   "distrito": "MAÑAZO",
+   "codigo_onpe": "4367",
+   "nombre": "IE 70011"
+  },
+  {
+   "distrito": "MAÑAZO",
+   "codigo_onpe": "15925",
+   "nombre": "IE MAÑAZO"
+  },
+  {
+   "distrito": "PAUCARCOLLA",
+   "codigo_onpe": "15926",
+   "nombre": "IE 70006"
+  },
+  {
+   "distrito": "PAUCARCOLLA",
+   "codigo_onpe": "53589",
+   "nombre": "IE 70022"
+  },
+  {
+   "distrito": "PAUCARCOLLA",
+   "codigo_onpe": "53590",
+   "nombre": "IE 70712"
+  },
+  {
+   "distrito": "PAUCARCOLLA",
+   "codigo_onpe": "4368",
+   "nombre": "IE TUPAC AMARU"
+  },
+  {
+   "distrito": "PICHACANI",
+   "codigo_onpe": "4369",
+   "nombre": "IE 70091 LARAQUERI"
+  },
+  {
+   "distrito": "PICHACANI",
+   "codigo_onpe": "50232",
+   "nombre": "IE 70133 DE PICHACANI"
+  },
+  {
+   "distrito": "PICHACANI",
+   "codigo_onpe": "7361",
+   "nombre": "IE 70727"
+  },
+  {
+   "distrito": "PICHACANI",
+   "codigo_onpe": "40792",
+   "nombre": "IE EDUARDO BENIGNO LUQUE ROMERO"
+  },
+  {
+   "distrito": "PICHACANI",
+   "codigo_onpe": "55152",
+   "nombre": "IE PRIMARIA HUACCOCHULLO"
+  },
+  {
+   "distrito": "SAN ANTONIO",
+   "codigo_onpe": "4370",
+   "nombre": "IE 70062 JUNCAL"
+  },
+  {
+   "distrito": "TIQUILLACA",
+   "codigo_onpe": "40793",
+   "nombre": "IE 70007"
+  },
+  {
+   "distrito": "TIQUILLACA",
+   "codigo_onpe": "4371",
+   "nombre": "IE SAN FRANCISCO"
+  },
+  {
+   "distrito": "VILQUE",
+   "codigo_onpe": "40794",
+   "nombre": "IE 70040"
+  },
+  {
+   "distrito": "VILQUE",
+   "codigo_onpe": "51956",
+   "nombre": "IE JUAN BUSTAMANTE DUEÑAS"
+  },
+  {
+   "distrito": "PLATERIA",
+   "codigo_onpe": "4373",
+   "nombre": "IE 70077 PLATERIA"
+  },
+  {
+   "distrito": "PLATERIA",
+   "codigo_onpe": "40795",
+   "nombre": "IE AGRO INDUSTRIAL DE CCOTA"
+  },
+  {
+   "distrito": "PLATERIA",
+   "codigo_onpe": "50233",
+   "nombre": "IE GAMALIEL CHURATA"
+  },
+  {
+   "distrito": "PLATERIA",
+   "codigo_onpe": "54438",
+   "nombre": "IE VICTOR RAUL HAYA DE LA TORRE"
+  },
+  {
+   "distrito": "PLATERIA",
+   "codigo_onpe": "6395",
+   "nombre": "IEP ADVENTISTA FERNANDO STAHL"
+  },
+  {
+   "distrito": "PLATERIA",
+   "codigo_onpe": "29837",
+   "nombre": "IESIA MANUEL Z CAMACHO"
+  },
+  {
+   "distrito": "AMANTANI",
+   "codigo_onpe": "55681",
+   "nombre": "IE 70002 NUESTRA SEÑORA DE LOS CAMPOS"
+  },
+  {
+   "distrito": "AMANTANI",
+   "codigo_onpe": "4375",
+   "nombre": "IE 70037 VIRGEN DE LAS MERCEDES"
+  },
+  {
+   "distrito": "AMANTANI",
+   "codigo_onpe": "40796",
+   "nombre": "IE AGRO ARTESANAL JEC MIGUEL GRAU"
+  }
+ ]
+}
