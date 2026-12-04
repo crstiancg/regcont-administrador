@@ -1,0 +1,16 @@
+{
+  # TLS lo termina Traefik (Dokploy); aquí sólo HTTP interno.
+  auto_https off
+}
+
+:80 {
+  root * /app/public
+  encode zstd br gzip
+  php_server
+
+  # Logs (útil en prod)
+  log {
+    output stdout
+    format console
+  }
+}
