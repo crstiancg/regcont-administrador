@@ -10,7 +10,11 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     git unzip \
     libzip-dev \
     libicu-dev \
-  && docker-php-ext-install -j"$(nproc)" zip intl bcmath pcntl \
+    libpng-dev \
+    libjpeg62-turbo-dev \
+    libfreetype6-dev \
+  && docker-php-ext-configure gd --with-freetype --with-jpeg \
+  && docker-php-ext-install -j"$(nproc)" zip intl bcmath pcntl gd \
   && rm -rf /var/lib/apt/lists/*
 
 COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
@@ -33,13 +37,18 @@ FROM dunglas/frankenphp:php8.4
 
 WORKDIR /app
 
-# Extensiones necesarias (Laravel 13 + MySQL + Passport)
+# Extensiones necesarias (Laravel 13 + MySQL + Passport + PhpSpreadsheet/gd)
 RUN apt-get update \
   && apt-get install -y --no-install-recommends \
      libzip-dev \
      libicu-dev \
+     libpng-dev \
+     libjpeg62-turbo-dev \
+     libfreetype6-dev \
+  && docker-php-ext-configure gd --with-freetype --with-jpeg \
   && docker-php-ext-install -j"$(nproc)" \
      pdo_mysql \
+     gd \
      zip \
      intl \
      bcmath \
