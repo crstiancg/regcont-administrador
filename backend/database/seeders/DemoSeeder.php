@@ -40,7 +40,9 @@ class DemoSeeder extends Seeder
         $data = json_decode(file_get_contents(__DIR__.'/data/demo_puno_2v2026.json'), true, flags: JSON_THROW_ON_ERROR);
 
         DB::transaction(function () use ($data) {
-            $real = ProcesoElectoral::query()->where('activo', true)->where('nombre', 'not like', 'DEMO%')->firstOrFail();
+            // El real puede no estar activo si ya se cargó un demo antes (re-ejecución).
+            $real = ProcesoElectoral::query()->where('nombre', 'not like', 'DEMO%')
+                ->orderByDesc('activo')->latest('id')->firstOrFail();
 
             ProcesoElectoral::query()->where('nombre', 'like', 'DEMO%')->get()->each(function (ProcesoElectoral $p) {
                 // Limpia una carga demo anterior: primero mesas (→ actas → votos en
